@@ -1,5 +1,7 @@
 # 百度贴吧 MCP | Baidu Tieba MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-devinchen2014-baidu-tieba-mcp-f41ae9fc/badge.svg)](https://www.tensorblock.co/mcp/servers/github-devinchen2014-baidu-tieba-mcp-f41ae9fc)
+
 LobeHub 用户请使用 [LobeHub setup / 接入说明](LOBEHUB.md)，包含专属官网入口、认证和来源配置。
 
 SocialDataX / 社媒数据助手 provides a hosted, read-only MCP service for public Baidu Tieba data. This repository contains connection metadata and client examples.
